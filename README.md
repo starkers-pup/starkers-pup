@@ -7,10 +7,12 @@
 </p>
 
 <p align="center">
-  hello,, w2iuf pls ^_^ i am sometimes horrible at reading tone so i apologise in advance if i misinterpret or misunderstand what u say!
-  <br> cuddles always enc even with dni. int at ur own caution and follow ur own dni! <br>
+  hello! i am friendly but please w2i because i often have public chat turned off.
+  <br> i am sometimes horrible at reading tone so i apologise in advance if i misinterpret or misunderstand what u say! <br>
+  interact at ur own caution and follow ur own dni! <br>
   $\color{#CBBFB2}{\textbf{profic, anti-harassment}}$
-  <br> ramune ٭ strawpage ٭ ata ٭ shared ٭ prns <br>
+  <br> <a href="https://ramune.cc/timjays">ramune</a> $\color{#CBBFB2}{٭}$ <a href="https://halos.atabook.org/">ata</a> $\color{#CBBFB2}{٭}$ <a href="https://rentry.co/puplamb">shared</a> $\color{#CBBFB2}{٭}$ <a href="https://timcest.straw.page/">strawpage</a> $\color{#CBBFB2}{٭}$ <a href="https://pronouns.cc/@starker">prns.cc</a>
+</p> <br>
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=300&style=italic&size=18&duration=4000&pause=1000&color=B6867F&center=true&vCenter=true&width=700&height=40&lines=Detective+Comics;Marvel;The+Crowded+Room;Omniscient+Reader's+Viewpoint;Bungo+Stray+Dogs;And+More!;" alt="Fandoms" /><br />
@@ -22,16 +24,16 @@
 <tr>
 <td width="50%" align="center" valign="middle">
     <details>
-<summary>I.</summary>
+<summary>1.</summary>
   <br>
    DNI: <16 yo, pro-c, zios, radqueer, terfs, homophobes, transphobes, sexists, etc.
   <br>
   <p> </p>
-     other than that, i block freely. i do not need to justify why i block ppl but if i block u, it's 99% probably because im in ur dni and want to avoid interactions.
+     other than that, i block freely. i do not need to justify why i block ppl but if i block u, 99% of the time it's because im in ur dni and want to avoid interactions.
 </td>
 <td width=50%" align="center" valign="middle">
   <details>
-<summary>II.</summary>
+<summary>2.</summary>
 BYF: i am often offline for long periods of time due to college.
     <br>
     i make kms/kys jokes ONLY w ppl im close with. i don't check dni for interactions that will only last for a few minutes at most (crowning, complimenting skins, replying to random whispers, etc). i only check them if u wanna be my friend or i wanna be ur friend.
