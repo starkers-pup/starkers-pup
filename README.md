@@ -8,7 +8,7 @@
 
 <p align="center">
   hello! i am very friendly but i prefer if u w2i w me unless we are already friends!
-  <br> cuddles always enc even with dni! spread love always! <br>
+  <br> cuddles always enc even with dni. int at ur own caution and follow ur own dni! <br>
   $\color{#CBBFB2}{\textbf{profic, anti-harassment}}$
   <br> ramune ٭ strawpage ٭ ata ٭ shared ٭ prns <br>
 </p>
