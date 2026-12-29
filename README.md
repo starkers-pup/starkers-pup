@@ -40,7 +40,7 @@ text text text text text
   <table width="80%">
     <tr>
       <td align="center" style="background-color: #0d1117; border: 5px solid #EFE8DA; border-radius: 10px; padding: 15px;">
-        <code>inherited your dad's crazy eyes...</code>
+        <code>you tell yourself that this is for the best</code>
       </td>
     </tr>
   </table>
