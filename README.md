@@ -7,7 +7,10 @@
 </p>
 
 <p align="center">
-  info $\color{#CBBFB2}{\textbf{info}}$ info
+  hello! i am very friendly but i prefer if u w2i w me unless we are already friends!
+  <br> cuddles always enc even with dni! spread love always! <br>
+  $\color{#CBBFB2}{\textbf{profic, anti-harassment}}$
+  <br> ramune ٭ strawpage ٭ ata ٭ shared ٭ prns <br>
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=300&style=italic&size=18&duration=4000&pause=1000&color=B6867F&center=true&vCenter=true&width=700&height=40&lines=Detective+Comics;Marvel;The+Crowded+Room;Omniscient+Reader's+Viewpoint;Bungo+Stray+Dogs;And+More!;" alt="Fandoms" /><br />
