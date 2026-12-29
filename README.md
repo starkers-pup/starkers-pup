@@ -34,8 +34,8 @@
   <details>
 <summary>2.</summary>
 BYF: i am often offline for long periods of time due to college.
-    <br>
-    i make kms/kys jokes ONLY w ppl im close with. i don't check dni for interactions that will only last for a few minutes at most (crowning, complimenting skins, replying to random whispers, etc). i only check them if u wanna be my friend or i wanna be ur friend.
+    <br> i make kms/kys jokes ONLY w ppl im close with. <br> <br> 
+    i don't check dni for interactions that will only last for a few minutes at most (crowning, complimenting skins, replying to random whispers, etc). i only check them if u wanna be my friend or i wanna be ur friend.
   <br> <br>
   don't sugarcoat things with me. whether u want to set boundaries w me or tell me off when i do something wrong, please be direct w me.
   <br>
