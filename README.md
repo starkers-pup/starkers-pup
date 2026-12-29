@@ -6,5 +6,32 @@
 </p>
 
 <p align="center">
-  $\color{#CBBFB2}{\textbf{hi guys}}$
+  $\color{#CBBFB2}{\textbf{info info info info}}$
 </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=300&style=italic&size=18&duration=4000&pause=1000&color=B6867F&center=true&vCenter=true&width=700&height=40&lines=Detective+Comics;Marvel;The+Crowded+Room;Omniscient+Reader's+Viewpoint;Bungo+Stray+Dogs;And+More!;" alt="Fandoms" /><br />
+</p>
+
+<img src="https://i.postimg.cc/3NJFF3cm/1798538972566-20261229181300.png" />
+
+<table width="100%" align="center">
+<tr>
+<td width="50%" align="center" valign="middle">
+
+<p align="center">
+    <details>
+<summary>BYF</summary>
+  <br>
+text text text text text
+  <br>
+</p>
+</td>
+<td width=50%" align="center" valign="middle">
+  <details>
+<summary>DNI</summary>
+  <br>
+text text text text text
+  <br>
+</td>
+</tr>
+</table>
