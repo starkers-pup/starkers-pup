@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  hello! i am very friendly but i prefer if u w2i w me unless we are already friends!
+  hello,, w2iuf pls ^_^ i am sometimes horrible at reading tone so i apologise in advance if i misinterpret or misunderstand what u say!
   <br> cuddles always enc even with dni. int at ur own caution and follow ur own dni! <br>
   $\color{#CBBFB2}{\textbf{profic, anti-harassment}}$
   <br> ramune ٭ strawpage ٭ ata ٭ shared ٭ prns <br>
@@ -22,16 +22,21 @@
 <tr>
 <td width="50%" align="center" valign="middle">
     <details>
-<summary>1.</summary>
+<summary>I.</summary>
   <br>
-text text text text text
+   DNI: <16 yo, pro-c, zios, radqueer, terfs, homophobes, transphobes, sexists, etc.
   <br>
+  <p> </p>
+     other than that, i block freely. i do not need to justify why i block ppl but if i block u, it's 99% probably because im in ur dni and want to avoid interactions.
 </td>
 <td width=50%" align="center" valign="middle">
   <details>
-<summary>2.</summary>
-  <br>
-text text text text text
+<summary>II.</summary>
+BYF: i am often offline for long periods of time due to college.
+    <br>
+    i make kms/kys jokes ONLY w ppl im close with. i don't check dni for interactions that will only last for a few minutes at most (crowning, complimenting skins, replying to random whispers, etc). i only check them if u wanna be my friend or i wanna be ur friend.
+  <br> <br>
+  don't sugarcoat things with me. whether u want to set boundaries w me or tell me off when i do something wrong, please be direct w me.
   <br>
 </td>
 </tr>
